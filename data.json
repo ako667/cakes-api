@@ -1,0 +1,22 @@
+{
+  "cakes": [
+    {
+      "id": 1765964451636,
+      "name": "Add your name in the body",
+      "description": "",
+      "price": 0
+    },
+    {
+      "id": 1765964683616,
+      "name": "Add your name in the body",
+      "description": "",
+      "price": 0
+    },
+    {
+      "id": 1765970344917,
+      "name": "Шоколадный торт",
+      "description": "Очень вкусный торт",
+      "price": 500
+    }
+  ]
+}
