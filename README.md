@@ -128,9 +128,22 @@ Response:
 # Example Postman Requests
 
 GET all cakes: GET http://localhost:3000/cakes
+<div>
+ <img src="Снимок экрана 2025-12-18 170744.png" align="center" height="300">
+</div>
 
 POST new cake: POST http://localhost:3000/cakes with JSON body
+<div>
+ <img src="Снимок экрана 2025-12-18 171239.png" align="center" height="300">
+</div>
 
 PUT update cake: PUT http://localhost:3000/cakes/:id with JSON body
+<div>
+ <img src="Снимок экрана 2025-12-18 171313.png" align="center" height="300">
+</div>
+
 
 DELETE cake: DELETE http://localhost:3000/cakes/:id
+<div>
+ <img src="Снимок экрана 2025-12-18 171323.png" align="center" height="300">
+</div>
