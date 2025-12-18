@@ -8,13 +8,6 @@ This is a simple backend API built with **Node.js** and **Express** that allows 
 ## Project Setup
 
 ### 1. Install dependencies
-Clone the repository and install dependencies using npm:
-
-```bash
-git clone <your-repo-url>
-cd <your-project-folder>
-npm install
-```
 
 Dependencies include:
 
